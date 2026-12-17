@@ -1,0 +1,14 @@
+# Blender backups and generated local renders
+*.blend[0-9]*
+/renders/
+/cache/
+
+# Local build dependencies and credentials
+node_modules/
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store
+Thumbs.db
